@@ -1,0 +1,159 @@
+{
+  "personal": {
+    "name": "Aphrodite",
+    "title": "Made by Hate",
+    "bio": "Hi, my name is Radit or often called Aphrodite, I am 17 years old. You can visit my telegram channel to see all my projects.",
+    "email": "Radit4revenge@owner.com",
+    "phone": "+62-877-1626-4746",
+    "location": "Jogjakarta, Indonesia",
+    "tagline": "Developer, Designer",
+    "avatar": "/images/profile.jpg"
+  },
+  "socialMedia": {
+    "instagram": {
+      "username": "Yilzi_dominan",
+      "url": "https://www.instagram.com/rd1tx7",
+      "icon": "Instagram"
+    },
+    "tiktok": {
+      "username": "aphrodite4revenge",
+      "url": "https://tiktok.com/@aphrodite4revenge",
+      "icon": "Music"
+    },
+    "telegram": {
+      "username": "Aphrodite",
+      "url": "https://t.me/Aphroditedotcom",
+      "icon": "Send"
+    },
+    "whatsapp": {
+      "phone": "6287716264746",
+      "url": "https://wa.me/6287716264746",
+      "icon": "MessageCircle"
+    },
+    "github": {
+      "username": "Aphroditegthb",
+      "url": "https://github.com/Aphroditeforrevenge",
+      "icon": "Github"
+    }
+  },
+  "techStack": [
+    {
+      "name": "React",
+      "category": "Frontend",
+      "level": "Expert",
+      "icon": "⚛️"
+    },
+    {
+      "name": "Next.js",
+      "category": "Frontend",
+      "level": "Expert",
+      "icon": "▲"
+    },
+    {
+      "name": "TypeScript",
+      "category": "Language",
+      "level": "Advanced",
+      "icon": "🔷"
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "Styling",
+      "level": "Expert",
+      "icon": "🎨"
+    },
+    {
+      "name": "Node.js",
+      "category": "Backend",
+      "level": "Advanced",
+      "icon": "🟢"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Database",
+      "level": "Advanced",
+      "icon": "🐘"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "E-Commerce Platform",
+      "description": "A modern e-commerce platform with real-time inventory management and payment integration",
+      "shortDescription": "Full-stack e-commerce with real-time updates",
+      "image": "/images/projects/project.jpg",
+      "technologies": ["React", "Node.js", "PostgreSQL", "Stripe"],
+      "demo": "https://example.com",
+      "github": "https://github.com/YilziiHCT",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Task Management App",
+      "description": "Collaborative task management tool with real-time synchronization",
+      "shortDescription": "Collaborative task management solution",
+      "image": "/images/projects/project.jpg",
+      "technologies": ["Next.js", "TypeScript", "Supabase"],
+      "demo": "https://example.com",
+      "github": "https://github.com/YilziiHCT",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Design System",
+      "description": "Comprehensive design system and component library",
+      "shortDescription": "Scalable component library",
+      "image": "/images/projects/project.jpg",
+      "technologies": ["React", "Storybook", "TypeScript"],
+      "demo": "https://example.com",
+      "github": "https://github.com/YilziiHCT",
+      "featured": false
+    }
+  ],
+  "content": {
+    "en": {
+      "nav": {
+        "home": "Home",
+        "projects": "Projects",
+        "contact": "Contact",
+        "location": "Location",
+        "social": "Social"
+      },
+      "hero": {
+        "greeting": "Hello, I'm Yilzi",
+        "tagline": "Full Stack Developer & Creative Problem Solver",
+        "cta": "Let's Work Together"
+      },
+      "about": {
+        "title": "About Me",
+        "description": "I'm a passionate developer from Malang with 5+ years of experience building web applications. I specialize in creating scalable, user-friendly solutions that solve real problems."
+      },
+      "footer": "© 2025 Yilzi. All rights reserved."
+    },
+    "id": {
+      "nav": {
+        "home": "Beranda",
+        "projects": "Proyek",
+        "contact": "Kontak",
+        "location": "Lokasi",
+        "social": "Sosial"
+      },
+      "hero": {
+        "greeting": "Halo, Saya Yilzi",
+        "tagline": "Developer Full Stack & Problem Solver Kreatif",
+        "cta": "Mari Berkolaborasi"
+      },
+      "about": {
+        "title": "Tentang Saya",
+        "description": "Saya adalah developer bersemangat dari Malang dengan pengalaman 5+ tahun membangun aplikasi web. Saya spesialis menciptakan solusi yang scalable dan user-friendly."
+      },
+      "footer": "© 2025 Yilzi. Semua hak dilindungi."
+    }
+  },
+  "theme": {
+    "primaryColor": "#2563eb",
+    "secondaryColor": "#1e40af",
+    "accentColor": "#3b82f6",
+    "darkBg": "#0f1419",
+    "lightBg": "#ffffff"
+  }
+}
